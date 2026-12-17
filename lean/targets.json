@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003514-C53B-HardyLittlewoodSecondMomentHypothesisKStar",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0337b87a25648c1bc434d07966b5cc6376f3f3df3099928d4c48518d2809165e",
+      "source": {
+        "revision": "3744e450e6c292b0dafe37e029aeeb375b1cff6f",
+        "path": "README.md",
+        "sha256": "b84cc8d747a6336d2c7eb39a3cb9de6841f08834f85cff5bab23de49543a2162",
+        "authors": [
+          "G. H. Hardy",
+          "J. E. Littlewood"
+        ],
+        "locator": "Section 5, printed p. 46, PDF p. 42, displayed second-moment inequality following “Hardy and Littlewood also made the following weaker conjecture”.",
+        "prior_credit": "Erdős stated the weaker bound in 1965. Erdős and Graham attributed it to Hardy and Littlewood in 1980. Davidson and Wooley prove it assuming weak Bombieri–Lang over the rationals."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $k\\ge 3$ and every real $\\varepsilon>0$, there is a constant $C>0$ such that for every integer $N\\ge 1$, $$\\sum_{n=1}^{N}r_k(n)^2\\le C N^{1+\\varepsilon}.$$",
+          "title": "Hardy–Littlewood Hypothesis K-star on the second moment of representation counts",
+          "value": "The second moment counts pairs of ordered representations with equal sums. It gives the averaged bound used in work on Waring’s problem."
+        },
+        "zh": {
+          "statement": "对每个固定整数 $k\\ge 3$ 以及任意实数 $\\varepsilon>0$，存在常数 $C>0$，使每个整数 $N\\ge 1$ 都满足 $$\\sum_{n=1}^{N}r_k(n)^2\\le C N^{1+\\varepsilon}.$$",
+          "title": "Hardy–Littlewood 假设 K 星的表示数二阶矩上界",
+          "value": "二阶矩计数幂和相等的有序表示对，给出华林问题研究中所用的平均上界。"
+        }
+      }
+    }
+  }
 }
